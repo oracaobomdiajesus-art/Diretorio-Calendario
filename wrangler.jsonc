@@ -1,0 +1,8 @@
+{
+  // Site estático: o Cloudflare só publica a pasta public/, sem build.
+  "name": "diretorio-calendario",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

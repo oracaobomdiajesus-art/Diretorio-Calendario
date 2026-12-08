@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diretório-Calendário: datas importantes</title>
+<meta name="description" content="Índice de datas importantes: Enem, vestibulares, pós-graduação, feriados, eleições e datas internacionais.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <h1>Diretório-Calendário</h1>
+  <p class="sub">Índice de datas importantes, com resumo, fonte oficial e link para notas.</p>
+</header>
+
+<main>
+  <section class="filtros" aria-label="Filtros">
+    <input id="busca" type="search" placeholder="Buscar evento (ex.: Enem, SAT, Carnaval)" aria-label="Buscar evento">
+    <div class="linha">
+      <label>País
+        <select id="pais"><option value="">Todos</option></select>
+      </label>
+      <label>Situação
+        <select id="situacao">
+          <option value="">Todas</option>
+          <option>Confirmada</option>
+          <option>Estimada</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="passadas"> Mostrar datas passadas</label>
+    </div>
+    <div id="assuntos" class="chips" role="group" aria-label="Assuntos"></div>
+  </section>
+
+  <p id="contagem" class="contagem" aria-live="polite"></p>
+  <div id="lista"></div>
+</main>
+
+<footer class="rodape">
+  <p><span class="selo estimada">Estimada</span> = data prevista, ainda sem edital ou fonte oficial. Confira sempre a fonte antes de se programar.</p>
+  <p id="atualizado"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
